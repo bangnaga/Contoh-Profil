@@ -1,0 +1,6 @@
+{
+  "name": "Portfolio Mahasiswa Farmasi",
+  "description": "Website personal branding interaktif untuk mahasiswa Farmasi dengan pengingat minum obat.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
